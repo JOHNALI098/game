@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        background-color: rgb(202, 92, 92);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .card{
+        width: 300px;
+        height: 400px;
+        background-color: rgb(122, 37, 77);
+        border-radius: 10px;
+        border: 3px solid white;
+        box-shadow: 0px 2px 15px black;
+        display: grid;
+        place-items: center;
+
+    }
+    .profile{
+        width: 150px;
+        height: 150px;
+        background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgKATrux7lHSCevJK6mFvYrtjZ408JHF0gyA&s);
+        background-size: cover;
+        background-position: center;
+        border-radius: 50%;
+        border: 1px solid black;
+    }
+    .content{
+        text-align: center;
+    }
+    .content p{
+        font-size: 22px;
+        margin: 5px 0;
+    color: skyblue;
+    }
+    .card button{
+        padding: 10px 15px;
+        font-size: 17px;
+        background-color: black;
+        color: azure;
+        border: none;
+        border-radius: 8px;
+        margin-top: 10px;
+        cursor: pointer;
+
+    }
+    .fa-brands{
+font-size: 30px;
+width: 30px;
+margin: 5px 0;
+
+    }
+     .fa-brands:hover{
+        transform: translateY(-5px);
+
+     }
+     .card button:hover{
+        background-color: blueviolet;
+
+     }                              
+
+
+</style>
+<body>
+    <div class="card">
+        <div class="profile"></div>
+            <div class="content">
+                <h1>Saliha Waheed</h1>
+                    <p>Web-Developer</p>
+                    <div class="icons">
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-instagram"></i>
+
+                    </div>
+                    <button>View Profile</button>
+                
+
+           
+
+        </div>
+
+    </div>
+</body>
+</html>
